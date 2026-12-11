@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Wali Murid - SekolahKu</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
+    body { background-color: #f0f4f8; color: #333; line-height: 1.6; }
+    header { background-color: #1e6091; color: white; padding: 18px 16px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 20px; }
+    .btn-logout { background-color: #e63946; color: white; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 13px; font-weight: bold; }
+    .container { max-width: 600px; margin: 20px auto; padding: 0 16px; }
+    .card { background: white; padding: 18px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-bottom: 16px; }
+    .card h2 { color: #1e6091; font-size: 16px; margin-bottom: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+    .status-lunas { display: inline-block; background-color: #d1fae5; color: #065f46; padding: 4px 10px; border-radius: 20px; font-size: 13px; font-weight: bold; }
+    .item { padding: 8px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+    .item:last-child { border-bottom: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dashboard Wali Murid</h1>
+    <a href="index.html" class="btn-logout">Keluar</a>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Profil Siswa</h2>
+      <p><strong>Nama:</strong> Budi Santoso</p>
+      <p><strong>Kelas:</strong> 4A (Sekolah Dasar)</p>
+      <p><strong>NISN:</strong> 0123456789</p>
+    </div>
+
+    <div class="card">
+      <h2>Status Pembayaran SPP</h2>
+      <p>Bulan Desember 2026: <span class="status-lunas">LUNAS</span></p>
+      <p style="font-size: 13px; color: #64748b; margin-top: 6px;">Tagihan berikutnya jatuh tempo pada 10 Januari 2027.</p>
+    </div>
+
+    <div class="card">
+      <h2>Pengumuman &amp; Jadwal Sekolah</h2>
+      <div class="item"><strong>15 Des 2026:</strong> Pembagian Rapor Semester Ganjil pukul 08.00 WIB.</div>
+      <div class="item"><strong>21 Des 2026:</strong> Awal Libur Semester Ganjil.</div>
+    </div>
+
+    <div class="card">
+      <h2>Materi Pelajaran Terbaru</h2>
+      <div class="item">📘 <strong>Matematika:</strong> Latihan Soal Pecahan &amp; Desimal</div>
+      <div class="item">📗 <strong>IPAS:</strong> Perubahan Wujud Benda di Sekitar Kita</div>
+    </div>
+  </div>
+
+</body>
+</html>
